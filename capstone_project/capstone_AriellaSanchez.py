@@ -135,7 +135,7 @@ plt.legend(title="Expense category", loc="upper right")
 plt.tight_layout()
 plt.savefig("charts/q2_department_spending.png", dpi=150, bbox_inches="tight")
 plt.show()
-#Finding: information technology department spent the most at $4,853,152.89, which is about 24.5% of total spending, compared to human resources at $1,754,493.47, which is about 8.8%. Most of information technology's spending went to software($3,122,399.02 which is 64% of total IT spending)
+#Finding: information technology department spent the most at $4,853,152.89, which is about 24.5% of total spending, compared to human resources at $1,754,493.47, which is about 8.8%. Most of information technology's spending went to software- they spent $3,122,399.02 on it which is 64% of total IT spending
 
 #---7. BUSINESS QUESTION 3-----------------------
 #Question: Does spending jump at the start or end of the year?
